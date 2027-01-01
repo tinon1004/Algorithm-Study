@@ -1,8 +1,9 @@
 class Solution {
     public int solution(int[][] sizes) {
         int answer = 0;
-        int mw = 0;
-        int mh = 0;
+        
+        int maxw = 0;
+        int maxh = 0;
         int w = 0;
         int h = 0;
         
@@ -11,11 +12,11 @@ class Solution {
             w = Math.max(sizes[i][0], sizes[i][1]);
             h = Math.min(sizes[i][0], sizes[i][1]);
             
-            mw = Math.max(mw, w);
-            mh = Math.max(mh, h);
+            maxw = Math.max(maxw, w);
+            maxh = Math.max(maxh, h);
         }
         
-        answer = mw * mh;
+        answer = maxw * maxh;
         
         return answer;
     }
