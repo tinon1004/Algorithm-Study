@@ -2,16 +2,14 @@ import java.util.*;
 
 class Solution {
     public long solution(long n) {
-        
-        String s = String.valueOf(n);
-        String[] str = s.split("");
-        
-        Arrays.sort(str);
-        
         String answer = "";
+        String str = String.valueOf(n);
+        String[] s = str.split("");
         
-        for (int i = str.length - 1; i >= 0; i--) {
-            answer += str[i];
+        Arrays.sort(s);
+        
+        for (int i = str.length() - 1; i >= 0; i--) {
+            answer += s[i];
         }
         
         return Long.parseLong(answer);
